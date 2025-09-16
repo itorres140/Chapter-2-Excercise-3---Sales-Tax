@@ -28,7 +28,8 @@ int main()
 	double total = purchase + (purchase * state_tax) + (purchase * county_tax);
 	
 	// Output
-	cout << "The total amount for your purchase is: $" << total;
+	cout << "The total amount for your purchase is: $" << total << endl;
+	cout << "You paid $" << (county_tax * state_tax) << "in sales tax." << endl;
 	
 	return 0;
 	
